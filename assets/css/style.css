@@ -307,3 +307,206 @@ footer p {
         font-size: 27px;
     }
 }
+
+/* =========================================
+   CHECKOUT & PEMBAYARAN
+========================================= */
+
+.checkout-container,
+.payment-container {
+    width: 84%;
+    max-width: 900px;
+    margin: 45px auto;
+}
+
+.checkout-container > h1 {
+    color: #6b3515;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.checkout-card,
+.payment-card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+.checkout-card h2,
+.payment-card h3 {
+    color: #8b4513;
+    margin-bottom: 15px;
+}
+
+.checkout-card h3 {
+    color: #6b3515;
+    margin-bottom: 8px;
+}
+
+.checkout-card p,
+.payment-card p {
+    color: #75685c;
+}
+
+.product-item {
+    padding: 15px 0;
+    border-bottom: 1px solid #eee2d5;
+}
+
+.product-item:last-child {
+    border-bottom: none;
+}
+
+.price {
+    color: #d97706;
+    font-weight: bold;
+}
+
+.total-row,
+.payment-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee2d5;
+}
+
+.checkout-card select,
+.checkout-card textarea {
+    width: 100%;
+    padding: 13px;
+    margin-top: 8px;
+    border: 1px solid #ddcbb8;
+    border-radius: 7px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    background-color: #fffdf9;
+    color: #382719;
+}
+
+.checkout-card select:focus,
+.checkout-card textarea:focus {
+    outline: none;
+    border-color: #d97706;
+}
+
+.checkout-card label {
+    display: block;
+    margin: 13px 0;
+    color: #382719;
+}
+
+.checkout-card input[type="radio"] {
+    margin-right: 8px;
+    accent-color: #8b4513;
+}
+
+.submit-button,
+.main-button {
+    display: block;
+    width: 100%;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 7px;
+    background-color: #d97706;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-button:hover,
+.main-button:hover {
+    background-color: #b45309;
+}
+
+.error-message {
+    background-color: #fee2e2;
+    color: #b91c1c;
+    padding: 13px;
+    border-radius: 7px;
+    margin-bottom: 18px;
+}
+
+/* HALAMAN PEMBAYARAN */
+
+.success-title {
+    color: #8b4513;
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.payment-total {
+    font-size: 30px;
+    font-weight: bold;
+    color: #d97706;
+    margin: 12px 0;
+}
+
+.payment-instruction {
+    background-color: #fff4e5;
+    border-left: 4px solid #d97706;
+    padding: 18px;
+    border-radius: 8px;
+    line-height: 1.8;
+}
+
+.upload-input {
+    display: block;
+    width: 100%;
+    margin: 18px 0;
+    padding: 12px;
+    border: 1px solid #ddcbb8;
+    border-radius: 7px;
+    background-color: #fffdf9;
+}
+
+.status-pending {
+    color: #d97706 !important;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.payment-card img {
+    display: block;
+    max-width: 100%;
+    max-height: 300px;
+    margin: 15px 0;
+    border-radius: 8px;
+    object-fit: contain;
+}
+
+/* RESPONSIVE CHECKOUT */
+
+@media (max-width: 600px) {
+    .checkout-container,
+    .payment-container {
+        width: 90%;
+        margin: 25px auto;
+    }
+
+    .checkout-container > h1 {
+        font-size: 25px;
+    }
+
+    .checkout-card,
+    .payment-card {
+        padding: 18px;
+    }
+
+    .payment-total {
+        font-size: 25px;
+    }
+
+    .total-row,
+    .payment-row {
+        font-size: 14px;
+    }
+}

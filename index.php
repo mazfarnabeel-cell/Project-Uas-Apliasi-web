@@ -18,7 +18,8 @@
             <a href="index.php">Beranda</a>
             <a href="#katalog">Katalog</a>
             <a href="#cara-pesan">Cara Pesan</a>
-            <a href="customer/login.php" class="login-btn">Login</a>
+            <a href="customer/login.php" class="login-btn">Login Customer</a>
+            <a href="admin/login.php" class="login-btn">Login Admin</a>
         </div>
     </nav>
 

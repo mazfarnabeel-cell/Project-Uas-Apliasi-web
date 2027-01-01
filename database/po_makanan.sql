@@ -67,6 +67,9 @@ CREATE TABLE `orders` (
   `payment_status` enum('unpaid','partial','paid') DEFAULT 'unpaid',
   `order_status` enum('pending','confirmed','processing','completed','cancelled') DEFAULT 'pending',
   `delivery_address` text NOT NULL,
+  `payment_method` varchar(50) DEFAULT NULL,
+  `payment_amount` decimal(12,2) NOT NULL DEFAULT 0.00,
+  `delivery_method` enum('pickup','delivery') NOT NULL DEFAULT 'delivery',
   `created_at` timestamp NOT NULL DEFAULT current_timestamp()
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
@@ -119,7 +122,10 @@ CREATE TABLE `po_periods` (
   `cutoff_days` int(11) DEFAULT 4,
   `status` enum('open','closed','completed') DEFAULT 'open'
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
-
+INSERT INTO `po_periods`
+(`po_id`, `po_name`, `start_date`, `delivery_date`, `cutoff_days`, `status`)
+VALUES
+(1, 'PO Januari 2027', '2027-01-01', '2027-01-11', 4, 'open');
 -- --------------------------------------------------------
 
 --
